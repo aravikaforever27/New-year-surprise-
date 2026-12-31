@@ -1,14 +1,65 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little New Year Secret ♡</title>
+    <title>A Little Secret ♡</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to Gotham ♡</h1>
-    <p>A little surprise is waiting for you...</p>
+    <div class="container" id="login">
+
+        <div class="bat">🦇🎀</div>
+
+        <h1>Welcome, my favourite person ♡</h1>
+
+        <p>
+            Gotham has a little secret for you.
+            <br>
+            But first, you'll have to unlock it.
+        </p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter the secret password..."
+        >
+
+        <button onclick="unlockWebsite()">
+            Unlock my little world ♡
+        </button>
+
+        <p id="error"></p>
+
+        <div class="footer">
+            Made with love, just for you.
+        </div>
+
+    </div>
+
+    <div class="container" id="welcome" style="display:none;">
+
+        <div class="bat">🦇💗</div>
+
+        <h1>You made it!</h1>
+
+        <p>
+            Happy New Year, my favourite human.
+            <br>
+            I have a little something for you.
+        </p>
+
+        <div class="footer">
+            Your secret world awaits ♡
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
+
