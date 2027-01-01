@@ -188,3 +188,20 @@ button:active {
     transform: rotate(0deg) scale(1.05);
     box-shadow: 0 8px 20px #00000066;
 }
+.music-button {
+    background: #f2a9cc;
+    color: #24213d;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 20px auto;
+    transition: transform 0.2s ease;
+}
+
+.music-button:hover {
+    transform: scale(1.08);
+}
