@@ -235,3 +235,10 @@ button:active {
     margin: 20px 0;
     letter-spacing: 2px;
 }
+.final-note {
+    color: #f2a9cc;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 18px;
+    letter-spacing: 1px;
+}
