@@ -267,3 +267,10 @@ button:active {
         max-width: 100%;
     }
 }
+.date-stamp {
+    color: #f2a9cc;
+    font-size: 9px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+    margin-top: 8px;
+}
