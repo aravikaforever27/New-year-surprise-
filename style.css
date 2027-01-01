@@ -77,3 +77,28 @@ button:active {
     margin-top: 24px;
     color: #aaaac4;
 }
+.small-heading {
+    color: #f2a9cc;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+.loader {
+    margin-top: 25px;
+    color: #f2a9cc;
+    font-size: 24px;
+    letter-spacing: 8px;
+    animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+    from {
+        opacity: 0.3;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+}
