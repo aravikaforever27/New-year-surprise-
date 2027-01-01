@@ -102,3 +102,42 @@ button:active {
         transform: scale(1.1);
     }
 }
+
+/* SCRAPBOOK STICKER DECORATIONS */
+
+.sticker-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.sticker-row img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    filter: drop-shadow(2px 4px 5px #00000055);
+    transition: transform 0.25s ease;
+}
+
+.sticker-row img:nth-child(1) {
+    transform: rotate(-10deg);
+}
+
+.sticker-row img:nth-child(2) {
+    transform: rotate(7deg);
+}
+
+.sticker-row img:nth-child(3) {
+    transform: rotate(-6deg);
+}
+
+.sticker-row img:nth-child(4) {
+    transform: rotate(10deg);
+}
+
+.sticker-row img:hover {
+    transform: scale(1.12) rotate(0deg);
+}
