@@ -1,7 +1,7 @@
 function unlockWebsite() {
     const password = document.getElementById("password").value;
 
-    if (password === "batman") {
+    if (password === "aravika") {
         document.getElementById("login").style.display = "none";
         document.getElementById("loading").style.display = "block";
 
