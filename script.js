@@ -25,3 +25,12 @@ function showSurprise() {
     document.getElementById("letter").style.display = "none";
     document.getElementById("letterContent").style.display = "block";
 }
+function playSong() {
+    const song = document.getElementById("ourSong");
+
+    if (song.paused) {
+        song.play();
+    } else {
+        song.pause();
+    }
+}
