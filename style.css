@@ -242,3 +242,28 @@ button:active {
     margin-top: 18px;
     letter-spacing: 1px;
 }
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 20px 15px;
+        box-sizing: border-box;
+    }
+
+    .sticker-row img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .polaroid {
+        max-width: 190px;
+        box-sizing: border-box;
+    }
+
+    .photo-section h2 {
+        font-size: 18px;
+    }
+
+    .music-button {
+        max-width: 100%;
+    }
+}
