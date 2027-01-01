@@ -229,3 +229,9 @@ button:active {
     margin: 15px 0;
     animation: pulse 1.5s infinite alternate;
 }
+.cute-divider {
+    color: #f2a9cc;
+    font-size: 15px;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
