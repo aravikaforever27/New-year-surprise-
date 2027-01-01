@@ -4,62 +4,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little Secret ♡</title>
+    <title>A Little New Year Secret ♡</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- PASSWORD SCREEN -->
     <div class="container" id="login">
+        <div class="bat">🦇 🎀</div>
+        <h1>A Little Secret...</h1>
+        <p>Somewhere in Gotham, a surprise is waiting just for you.</p>
+        <p>Can you unlock it?</p>
 
-        <div class="bat">🦇🎀</div>
+        <input type="password" id="password"
+               placeholder="Enter the secret password">
 
-        <h1>Welcome, my favourite person ♡</h1>
-
-        <p>
-            Gotham has a little secret for you.
-            <br>
-            But first, you'll have to unlock it.
-        </p>
-
-        <input
-            type="password"
-            id="password"
-            placeholder="Enter the secret password..."
-        >
-
-        <button onclick="unlockWebsite()">
-            Unlock my little world ♡
-        </button>
-
+        <button onclick="unlockWebsite()">Unlock ♡</button>
         <p id="error"></p>
-
-        <div class="footer">
-            Made with love, just for you.
-        </div>
-
+        <div class="footer">Made with love ♡</div>
     </div>
 
+    <!-- LOADING SCREEN -->
+    <div class="container" id="loading" style="display:none;">
+        <div class="bat">🦇</div>
+        <h1>Entering Gotham...</h1>
+        <p>A little surprise is on its way.</p>
+        <div class="loader">♡ ♡ ♡</div>
+    </div>
+
+    <!-- WELCOME SCREEN -->
     <div class="container" id="welcome" style="display:none;">
+        <div class="bat">🦇 🎀</div>
+        <p class="small-heading">A SPECIAL DELIVERY FROM GOTHAM</p>
+        <h1>You've made it!</h1>
+        <p>Happy New Year, my favourite person.</p>
+        <p>Welcome to your very own little universe.</p>
 
-        <div class="bat">🦇💗</div>
+        <button onclick="openLetter()">Open your letter 💌</button>
 
-        <h1>You made it!</h1>
+        <div class="footer">2027 · Made with love ♡</div>
+    </div>
 
+    <!-- LETTER SCREEN -->
+    <div class="container" id="letter" style="display:none;">
+        <div class="bat">💌</div>
+        <h1>A letter for you</h1>
+        <p>There's a little something I've been wanting to tell you...</p>
+
+        <button onclick="showSurprise()">
+            Read my letter ♡
+        </button>
+    </div>
+
+    <!-- FINAL LETTER CONTENT -->
+    <div class="container" id="letterContent" style="display:none;">
+        <div class="bat">🎀 🦇</div>
+        <h1>To my favourite person ♡</h1>
         <p>
-            Happy New Year, my favourite human.
-            <br>
-            I have a little something for you.
+            Happy New Year!
+            I hope this year brings you happiness,
+            beautiful memories and countless reasons to smile.
         </p>
-
-        <div class="footer">
-            Your secret world awaits ♡
-        </div>
-
+        <p>
+            I'm so glad you're part of my little universe.
+        </p>
+        <div class="footer">With love, always ♡</div>
     </div>
 
     <script src="script.js"></script>
 
 </body>
 </html>
-
