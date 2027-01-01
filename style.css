@@ -141,3 +141,42 @@ button:active {
 .sticker-row img:hover {
     transform: scale(1.12) rotate(0deg);
 }
+/* PHOTO SCRAPBOOK */
+
+.photo-section {
+    margin-top: 35px;
+}
+
+.photo-section h2 {
+    color: #f2a9cc;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.polaroid {
+    background: #fff8fb;
+    padding: 12px 12px 8px;
+    width: 190px;
+    margin: 20px auto;
+    transform: rotate(-3deg);
+    box-shadow: 0 5px 15px #00000055;
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.photo-placeholder {
+    background: #f8dce9;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.polaroid p {
+    color: #594052;
+    font-size: 12px;
+    margin-top: 12px;
+}
