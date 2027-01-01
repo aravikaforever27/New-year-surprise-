@@ -210,3 +210,15 @@ button:active {
     text-decoration: none;
     box-sizing: border-box;
 }
+.photo-section > p {
+    color: #f2a9cc;
+    font-size: 13px;
+    font-style: italic;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.polaroid p {
+    font-family: cursive;
+    font-style: italic;
+}
