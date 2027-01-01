@@ -205,3 +205,8 @@ button:active {
 .music-button:hover {
     transform: scale(1.08);
 }
+.music-button {
+    display: inline-block;
+    text-decoration: none;
+    box-sizing: border-box;
+}
