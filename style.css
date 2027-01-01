@@ -180,3 +180,11 @@ button:active {
     font-size: 12px;
     margin-top: 12px;
 }
+.polaroid {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.05);
+    box-shadow: 0 8px 20px #00000066;
+}
